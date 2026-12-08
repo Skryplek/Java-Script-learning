@@ -1,0 +1,13 @@
+#menu {
+    position: fixed;
+    top: -250px;
+    left: 100px;
+    width: 250px;
+    height: 100%;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+#menu.open {
+    top: 0;
+}
