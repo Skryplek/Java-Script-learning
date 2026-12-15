@@ -1,0 +1,8 @@
+#dropdown {
+    display: none;
+}
+
+#dropdown.open {
+    display: flex;
+    flex-direction: column;
+}
