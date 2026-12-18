@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+        <h1>Mój sklep</h1>
+
+    <button id="cart-button">
+        Koszyk 🛒
+    </button>
+
+    <section id="products">
+
+        <div class="product">
+            <h3>Jabłko</h3>
+            <p>10 zł</p>
+            <button data-name="Jabłko" data-price="10">
+                Dodaj do koszyka
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Banan</h3>
+            <p>15 zł</p>
+            <button data-name="Banan" data-price="15">
+                Dodaj do koszyka
+            </button>
+        </div>
+
+        <div class="product">
+            <h3>Gruszka</h3>
+            <p>20 zł</p>
+            <button data-name="Gruszka" data-price="20">
+                Dodaj do koszyka
+            </button>
+        </div>
+
+    </section>
+
+    <div id="cart" class="cart">
+
+        <h2>Twój koszyk</h2>
+
+        <div id="cart-products"></div>
+
+        <p id="cart-total">Suma: 0 zł</p>
+
+    </div>
+</body>
+</html>
